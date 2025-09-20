@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>string</h1>
+</body>
+<script>
+    var s="developer";
+    var s2="    tester    ";
+    var s1='jd skj f;a';
+    console.log(s);
+    console.log(s1);
+    s[1]="k";
+    console.log(s);
+    console.log(`hello ${s}`);
+    document.write(`hello ${s}`); 
+    console.log(s.length);
+    console.log(s.charAt('e'));
+    console.log(s.charCodeAt('l'));
+    console.log(s.at(1));
+    console.log(s[2]);
+    console.log(s.slice(1,8));
+    console.log(s.toUpperCase())
+    console.log(s.toLowerCase());
+    console.log(s.concat(s2));
+    console.log(s2.trim())
+    console.log(s2.trimEnd());
+    console.log(s2.trimStart());
+    console.log(s2.replace("e","-"))
+    console.log(s2.replaceAll(" ","-"))
+    console.log(s2.repeat(4))
+    console.log(s1.split());
+    console.log(s2.indexOf("s"))
+    console.log(s2.lastIndexOf("e"))
+    console.log(s.search(/\v/))
+    console.log(s.includes('e'))
+    console.log(s.match("ev"))
+    console.log(s.startsWith("d"))
+    console.log(s.endsWith("r"))
+</script>
+
+<script>
+      var a="Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam odit dolorem necessitatibus, nisi magnam dolore saepe tenetur qui deserunt eum"; 
+    
+     console.log(a.toUpperCase());
+     document.write(a.toUpperCase());
+
+      console.log(`vishnu vardhan ${a}<br>`);
+    document.write(`vishnu vardhan ${a}<br>`); 
+
+      console.log(a.toLowerCase());
+      document.write(a.toLowerCase());
+
+</script>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>object</h1>
+</body>
+<script>
+    var data={
+        name:"sam",
+        age:21
+    };
+    console.log(data)
+    console.log("hello "+data.name)
+    data.age=23
+    console.log(data.age)
+    console.log(data)
+    data.city="chennai";
+    data.nothing="";
+    console.log(data)
+    delete data.nothing
+    console.log(data)
+    var std={
+        id:101,
+        name:"jam",
+        section:"A",
+        address:{
+            street:1,
+            dict:"erode"
+        }
+    }
+    console.log(std)
+    console.log(std.address.dict)
+
+    var items=[
+        {id:101,name:"ken"},
+        {id:102,name:"dev"},
+        {id:103,name:"sam"},
+    ]
+    console.log(items)
+    console.log(items[1].name)
+    console.log(items[0].id)
+    items.forEach(i=>{console.log(i.id+" - "+i.name)})
+</script>
+</html>

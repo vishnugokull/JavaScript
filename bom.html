@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>bom</h1>
+    <button onclick=back()>back</button>
+    <button onclick=forward()>forward</button>
+</body>
+<script>
+    //alert("hello!!!");
+    //prompt("your name");
+    //var name=prompt("enter your name");
+    document.write(name);
+    console.log(name);
+    //confirm("are you sure!!!");
+    //print();
+    // window.open("https://www.youtube.com/");
+    //close();
+    console.log(location.href);
+    //location.href="https://www.youtube.com/";
+    //close();
+    function back(){
+        history.back()
+    }
+    function forward(){
+        history.forward()
+    }
+    console.log(navigator.language);
+    console.log(navigator.userAgent);
+    console.log(navigator.appName);
+    document.cookie="username=dev; path=/; max-age=3600";
+    //alert("cookie set")
+    //number conversion
+    var num=78;
+    console.log(num);
+    var nums=num.toString()
+    console.log(nums);
+    console.log(typeof nums)
+    
+    var name="bjh";
+    var nnumss=Number(name)
+    console.log(nnumss)
+    console.log(typeof nnumss)
+    var s1="123ghl"
+    var parsed=parseInt(s1);
+    console.log(parsed);
+    console.log(typeof parsed);
+
+    var num=68;
+    console.log(num);
+    var nums=num.toString()
+    console.log(nums);
+    console.log(typeof nums);
+</script>
+</html>

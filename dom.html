@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>dom</h1>
+    <a href="https://www.w3schools.com/w3css/5/w3.css">go to</a>
+<a href="https://www.w3schools.com/w3css/5/w3.css">go to</a>
+<!-- <embed src="https://www.w3schools.com/w3css/5/w3.css" type=""> -->
+    <form action="">
+        <label for="name">name</label>
+        <input type="text">
+        <button type="submit">submit</button>
+    </form>
+    <img src="" alt="">
+    <h1>dom element</h1>
+    <div id="demo">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Doloribus, minima explicabo exercitationem odit ex maiores impedit assumenda nobis doloremque libero dolor cum laborum cupiditate nesciunt vitae dolorum corporis sapiente accusantium.</div>
+    <div class="info">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro, impedit beatae hic similique eaque saepe tempora inventore rem natus facilis? Vitae quisquam eveniet magnam dolorum totam accusamus perferendis doloremque recusandae.</div>
+ <div class="info">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro, impedit beatae hic similique eaque saepe tempora inventore rem natus facilis? Vitae quisquam eveniet magnam dolorum totam accusamus perferendis doloremque recusandae.</div>
+ <div class="info">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro, impedit beatae hic similique eaque saepe tempora inventore rem natus facilis? Vitae quisquam eveniet magnam dolorum totam accusamus perferendis doloremque recusandae.</div>
+<div id="data">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Recusandae dolorem porro nesciunt impedit maxime reprehenderit vero commodi! Dolorem, quos deserunt dolor quae reiciendis magni distinctio vel molestias obcaecati nam! Ea?</div>
+</body>
+<script>
+    document.write("hello")
+    console.log(document.links.length)
+    console.log(document.body)
+    // console.log(document.embeds.length)
+    console.log(document.forms.length)
+    console.log(document.head)
+    console.log(document.images.length)
+    console.log(document.scripts)
+    console.log(document.title)
+    document.getElementById("demo").style.backgroundColor="blue";
+    var para=document.getElementById("demo")
+    para.style.border="2px solid black";
+    para.style.color="white";
+    var classDemo=document.getElementsByClassName("info")
+    classDemo[0].style.backgroundColor="orange"
+    classDemo[1].style.backgroundColor="pink"
+classDemo[2].style.backgroundColor="red"
+classDemo[0].style.color="yellow"
+    classDemo[1].style.padding="10px"
+classDemo[2].style.fontsize="20px"
+var heading=document.getElementsByTagName("h1")
+for (let i=0;i<heading.length;i++){
+    heading[i].style.fontsi="30px"
+    heading[i].style.fontweight="100"
+}
+// document.getElementsByTagName("h1").style.color="red";
+let d=document.querySelector(".info");
+    d.style.Color="black";
+let dd=document.querySelectorAll(".info");
+dd.forEach(el=>el.style.backgroundColor="red")
+var box=document.getElementById("data")
+box.style.color="red"
+box.style.fontSize="20px"
+box.style.fontFamily="arial"
+box.style.textAlign="center"
+
+box.style.border="1px solid black"
+box.style.backgroundColor="black"
+box.style.margin="5px"
+box.style.padding="5px"
+
+box.style.position="relative"
+box.style.cursor="pointer"
+
+
+</script>
+</html>

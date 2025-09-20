@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>condition</h1>
+</body>
+<script>
+    var num=prompt("enter number");
+    if (num>20){
+        console.log("true")
+    }
+    else{
+        console.log("it is small num")
+    }
+    var mark=78;
+    if (mark>90){
+        console.log("A grade")
+    }
+    else if (mark>70){
+        console.log("B grade")
+    }
+    else if (mark>50){
+        console.log("c grade")
+    }
+    else {
+        console.log("no grade")
+    }
+    var a=97;
+    var b=89;
+    var c=34;
+    if(a>b){
+        if (a>c){
+             console.log("a big")
+        }
+        else{
+            console.log("c big")
+        }
+    }
+    else{
+        if (b>c){
+            console.log("b big")
+        }
+        else{
+            console.log("c big")
+        }
+    }
+var a=prompt("enter number a");
+var b=prompt("enter number b");
+var day=1;
+switch (day) {
+    case 1:
+        var c=a+b;
+        console.log("sum is"+c);
+        break;
+    case 2:
+        var c=a-b;
+        console.log("sub is"+c);
+        break;
+    case 3:
+        var c=a*b;
+        console.log("multi is"+c);
+        break;
+
+    default:
+        console.log("invalid")
+        break;
+}
+</script>
+</html>

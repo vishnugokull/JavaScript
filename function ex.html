@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    function exercise 
+    <button onclick="stopInterval()">submit</button>
+    <button onclick="stopTimeout()">stop</button>
+</body>
+</body>
+<script>
+    let interval=setInterval(()=>{
+    
+    document.write("vishnu vardhan <br>");
+},1000)
+var timeout=setTimeout(()=>{
+   
+    document.write("How are you");
+},15000)
+
+function stopInterval() {
+    clearInterval(interval);
+   document.write("interval stoped");
+}
+stopInterval()
+function stopTimeout(){
+    clearTimeout(timeout);
+     document.write("timeout canceled");
+} 
+stopTimeout()
+</script>
+</html>

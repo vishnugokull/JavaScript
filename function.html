@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>function</h1>
+    <button onclick="stopInterval()">stop interval</button>
+    <button onclick="stopTimeout()">stop timeout</button>
+</body>
+<script>
+    // named function
+    function greet() {
+        alert("function page")
+        console.log("hello")
+    }
+    greet();
+    
+    //anoymous function
+    var add=function(a,b){
+       console.log(a+b);
+       return a+b;
+    }
+console.log(add(23,45))
+
+//arrow function
+var sub=(a,b)=>a*b;
+console.log(sub(9,2));
+
+// local and global
+let a="maya"
+function global() {
+    let b="vikram";
+    console.log(a);
+    console.log(b);
+}
+global();
+console.log(a)
+//console.log(b);
+
+// argumrents and parameters
+function data(name,age){
+    document.write("name is : "+name+"<br>");
+    document.write("age is : "+age);
+    return age;
+}
+var s=data("sam",21);
+console.log(s)
+
+
+//return function 
+function div(a,b){
+    return a/b;
+}
+var num=div(23,9);
+console.log(num)
+console.log(div(45,2))
+
+// callback
+function first(name,callback) {
+    alert("hello "+name);
+    callback()
+}
+function second() {
+    console.log("welcome to our site")
+}
+var names="teju"
+first(names,second)
+// arrow function
+var arrow=()=>console.log("hii");
+arrow()
+
+var std=(name,age=21)=>{
+console.log(name);
+console.log(age);
+};
+std(names)
+
+
+
+
+function buyProduct() {
+  
+  let product = prompt("Enter product name:");
+  let price = prompt("Enter price of" + product + "(per item):");
+
+  let qty = 3;
+  let subtotal = price* qty;
+  
+  let gst = subtotal*0.05;
+  let total = subtotal+gst;
+
+  console.log(product + " x " + qty + "="+subtotal);
+  console.log("GST(5%) ="+gst);
+  console.log("Total Price ="+total);
+}
+
+// buyProduct();
+
+let interval=setInterval(()=>{
+    
+    console.log("interval is running");
+},1000)
+var timeout=setTimeout(()=>{
+   
+    console.log("timeout ");
+},5000)
+
+function stopInterval() {
+    clearInterval(interval);
+    console.log("interval stoped");
+}
+
+function stopTimeout(){
+    clearTimeout(timeout);
+    console.log("timeout canceled");
+} 
+
+
+
+
+</script>
+</html>

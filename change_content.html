@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="para" onclick="changeText()">hello</div>
+    <div id="p1" onclick="changecontent()">lorem </div>
+    <div id="last" style="display: none;">text</div>
+</body>
+<script>
+    // document.getElementById("para").innerHTML="<h1>welcome</h1>";
+    function changeText(){
+        let demo=document.getElementById("para");
+        demo.innerHTML="<h1>welcome to our website</h1>";
+        demo.style.color="red";
+    }
+
+// let cat=document.getElementById("p1");
+// cat.innerText="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem earum facere accusantium maxime optio dolores alias commodi quisquam cupiditate nulla tempore, est eos minus vitae quis porro? Voluptates, accusantium hic?"
+function changecontent(){
+   let cat=document.getElementById("p1");
+cat.innerText="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem earum facere accusantium maxime optio dolores alias commodi quisquam cupiditate nulla tempore, est eos minus vitae quis porro? Voluptates, accusantium hic?"
+ cat.style.fontSize="30px";
+}
+let content=document.getElementById("last").textContent
+document.write(content)
+console.log(content)
+</script>
+</html>
